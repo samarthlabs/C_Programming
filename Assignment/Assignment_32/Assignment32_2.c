@@ -1,0 +1,34 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////
+//
+// Function Name: Diplay()
+// Description: Write a recursive program which display below pattern.
+// Input: Integer
+// Output: Integer
+// Author: Samarth Devram Shelke
+// Date: 15/12/2026
+//
+/////////////////////////////////////////////////////////////////////////////////////////////////////
+// Input: 5
+// Output: 1    2    3    4    5
+/////////////////////////////////////////////////////////////////////////////////////////////////////
+
+void Display()
+{
+    static int iCnt = 1;
+    if(iCnt <= 5)
+    {
+        printf("%d\t",iCnt);
+        iCnt++;
+        Display();
+    }
+}
+
+int main()
+{   
+    Display();
+    
+    return 0;
+}
